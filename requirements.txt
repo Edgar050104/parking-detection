@@ -1,0 +1,27 @@
+# Parking Detection System - Dependencies
+# ========================================
+
+# Deep Learning & Computer Vision
+ultralytics>=8.0.0          # YOLOv8
+torch>=2.0.0                # PyTorch
+torchvision>=0.15.0         # Computer vision ops
+opencv-python>=4.8.0        # OpenCV
+numpy>=1.24.0               # Numerical computing
+
+# Web Framework
+flask>=2.3.0                # Web server
+werkzeug>=2.3.0             # WSGI utilities
+
+# Data Processing
+pyyaml>=6.0                 # YAML parsing
+tqdm>=4.65.0                # Progress bars
+Pillow>=9.5.0               # Image processing
+
+# Optional: GPU acceleration
+# nvidia-cuda-runtime-cu12>=12.0  # CUDA runtime
+# nvidia-cudnn-cu12>=8.9          # cuDNN
+
+# Development
+# pytest>=7.0.0              # Testing
+# black>=23.0.0              # Code formatting
+# flake8>=6.0.0              # Linting

@@ -1,0 +1,9 @@
+dataset/
+dataset_yolo/
+runs/
+__pycache__/
+*.pyc
+venv/
+uploads/
+*.mp4
+*.avi
